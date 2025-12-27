@@ -1,0 +1,16 @@
+node_modules
+.git
+.gitignore
+.env.local
+.env.*.local
+npm-debug.log
+yarn-error.log
+.DS_Store
+dist
+coverage
+.next
+.nuxt
+build
+*.log
+.cache
+.turbo
